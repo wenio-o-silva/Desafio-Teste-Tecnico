@@ -1,0 +1,82 @@
+############################
+# OS & IDE Files (Ignorar em todo lugar)
+############################
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.idea
+.vscode
+*.swp
+*.swo
+
+############################
+# Logs (Geral)
+############################
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+############################
+# Node.js (Frontend e Backend)
+############################
+# Ignora a pasta node_modules onde quer que ela apareça
+node_modules/
+.npm
+.node_history
+
+############################
+# Environment Variables (Segurança)
+############################
+# Nunca suba chaves privadas ou configurações de banco
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+
+############################
+# BACKEND: Strapi (Específico v3/v4)
+############################
+backend/.tmp/
+backend/.cache/
+backend/build/
+backend/dist/
+backend/exports/
+
+# Ignorar uploads de mídia locais, mas manter a pasta
+backend/public/uploads/*
+!backend/public/uploads/.gitkeep
+
+# Arquivos de backup/dump do Strapi
+backend/*.sql
+backend/*.sqlite
+backend/dump.json
+
+############################
+# FRONTEND: Next.js
+############################
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/dist/
+
+# Dependências de deploy (Vercel/Netlify)
+frontend/.vercel
+
+# TypeScript e Definições geradas
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+
+############################
+# Misc
+############################
+coverage/
+.yarn/
