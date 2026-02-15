@@ -1,0 +1,125 @@
+############################
+# OS & System Files
+############################
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+.Spotlight-V100
+.Trashes
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msm
+*.msp
+
+############################
+# IDEs & Editors
+############################
+.idea
+.vscode
+*.swp
+*.swo
+*.swn
+*#
+nbproject
+
+############################
+# Logs & Databases
+############################
+*.log
+*.sql
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+lcov.info
+*.pid
+pids
+logs
+results
+coverage
+
+############################
+# Node.js (Applies to both)
+############################
+# Sem a barra inicial para pegar dentro de backend/ e frontend/
+node_modules/
+.npm
+.node_history
+lib-cov
+
+############################
+# Environment Variables
+############################
+# Ignora arquivos .env em qualquer pasta para segurança
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+
+############################
+# Backend (Strapi)
+############################
+# Pasta temporária do Strapi
+.tmp/
+
+# Builds do admin
+build/
+exports/
+
+# Uploads de mídia (mantendo o gitkeep para a pasta existir)
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Arquivos específicos do Strapi
+license.txt
+.strapi-updater.json
+*.cache
+
+############################
+# Frontend (Next.js)
+############################
+# Pasta de build do Next
+.next/
+
+# Exportação estática
+out/
+
+# Integração com Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+############################
+# Misc / Packages
+############################
+*.7z
+*.csv
+*.dat
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.seed
+*.so
+*.out
+
+# Yarn Integrity
+.yarn-integrity
