@@ -26,7 +26,6 @@ lerna-debug.log*
 ############################
 # Node.js (Frontend e Backend)
 ############################
-# Ignora a pasta node_modules onde quer que ela apareça
 node_modules/
 .npm
 .node_history
